@@ -33,6 +33,12 @@ I build web applications with Java, JavaScript, Spring Boot, Node.js, and React.
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
 </p>
 
+**Databases**
+
+- MySQL
+- MariaDB
+- H2
+
 ### 🚀 Featured projects
 
 <table>
