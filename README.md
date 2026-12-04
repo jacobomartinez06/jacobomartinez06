@@ -1,21 +1,21 @@
 <div align="center">
 
-# Hola, soy Jacobo 👋
+# Hi, I’m Jacobo 👋
 ### Jacobo Martínez Martín
 
-**Código · Proyectos · Aprendizaje**
+**Code · Projects · Learning**
 
-<a href="https://github.com/jacobomartinez06?tab=repositories"><img src="https://img.shields.io/badge/Explorar_mis_proyectos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explorar mis proyectos" /></a>
+<a href="https://github.com/jacobomartinez06?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" /></a>
 
 </div>
 
 ---
 
-### 👨‍💻 Sobre mí
+### 👨‍💻 About me
 
-Aquí comparto mis proyectos y prácticas de programación: desde juegos en Python hasta desarrollo con Java y JavaScript. Un espacio para construir, experimentar y seguir aprendiendo.
+I share my projects and programming coursework here, from Python games to Java and JavaScript development. A space to build, experiment, and keep learning.
 
-### 🛠️ Tecnologías con las que trabajo
+### 🛠️ Technologies I work with
 
 <p>
 <img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -23,43 +23,43 @@ Aquí comparto mis proyectos y prácticas de programación: desde juegos en Pyth
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
 
-### 🗂️ Una selección de mi código
+### 🗂️ Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 #### 🧠 Memory M3
-Juego Memory en equipo para Fundamentos de Programación.
+A memory game built as a team for Programming Fundamentals.
 
-**Python** · Proyecto colaborativo
+**Python** · Team project
 
-[Ver proyecto →](https://github.com/jacobomartinez06/memory-m3-grupo-Jacobo-Adrian-y-Gonzalo)
+[View project →](https://github.com/jacobomartinez06/memory-m3-grupo-Jacobo-Adrian-y-Gonzalo)
 
 </td>
 <td width="50%" valign="top">
 
 #### 🧩 Migrations · Seeders · Models
-Repositorio de prácticas de migraciones, datos iniciales y modelos.
+Coursework exploring migrations, seed data, and models.
 
-**JavaScript** · Prácticas
+**JavaScript** · Coursework
 
-[Ver repositorio →](https://github.com/jacobomartinez06/Lab-1-Migrations-Seeders-Models)
+[View repository →](https://github.com/jacobomartinez06/Lab-1-Migrations-Seeders-Models)
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>📚 Más prácticas de programación</b></summary>
+<summary><b>📚 More programming coursework</b></summary>
 
-- [Fundamentos de Programación · M2](https://github.com/jacobomartinez06/2526.1C.M2) — Python.
-- [Prácticas de DP1](https://github.com/jacobomartinez06/dp12025-control-check-1-g3-2025-2025-G3-lab-control-check-1) — Java.
+- [Programming Fundamentals · M2](https://github.com/jacobomartinez06/2526.1C.M2) — Python.
+- [DP1 coursework](https://github.com/jacobomartinez06/dp12025-control-check-1-g3-2025-2025-G3-lab-control-check-1) — Java.
 
 </details>
 
 ---
 
 <div align="center">
-<sub>Aprender. Construir. Mejorar.</sub>
+<sub>Learn. Build. Improve.</sub>
 </div>
