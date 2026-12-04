@@ -13,50 +13,54 @@
 
 ### 👨‍💻 About me
 
-I share my projects and programming coursework here, from Python games to Java and JavaScript development. A space to build, experiment, and keep learning.
+I build web applications with Java, JavaScript, Spring Boot, Node.js, and React. Here I share the projects I’m focusing on: Pocket Imperium and Planit.
 
 ### 🛠️ Technologies I work with
 
+**Languages**
+
 <p>
 <img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 </p>
 
-### 🗂️ Selected projects
+**Frameworks & Runtime**
+
+<p>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+</p>
+
+### 🚀 Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🧠 Memory M3
-A memory game built as a team for Programming Fundamentals.
+#### 🪐 Pocket Imperium
+A team game development project.
 
-**Python** · Team project
+**Java · Spring Boot · React**
 
-[View project →](https://github.com/jacobomartinez06/memory-m3-grupo-Jacobo-Adrian-y-Gonzalo)
+[View repository →](https://github.com/gii-is-DP1/dp1-2627-groupproject-group-L11)
 
 </td>
 <td width="50%" valign="top">
 
-#### 🧩 Migrations · Seeders · Models
-Coursework exploring migrations, seed data, and models.
+#### 🧭 Planit
+My web application project.
 
-**JavaScript** · Coursework
+**JavaScript · Node.js · React**
 
-[View repository →](https://github.com/jacobomartinez06/Lab-1-Migrations-Seeders-Models)
+[View repository →](https://github.com/jacobomartinez06/planit)
+
+<sub>Private repository · access required</sub>
 
 </td>
 </tr>
 </table>
-
-<details>
-<summary><b>📚 More programming coursework</b></summary>
-
-- [Programming Fundamentals · M2](https://github.com/jacobomartinez06/2526.1C.M2) — Python.
-- [DP1 coursework](https://github.com/jacobomartinez06/dp12025-control-check-1-g3-2025-2025-G3-lab-control-check-1) — Java.
-
-</details>
 
 ---
 
